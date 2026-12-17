@@ -75,20 +75,6 @@ ai-portfolio-apps/
 └── README.md
 ```
 
----
-
-## 📝 Resume Line
-
-```
-AI Portfolio — 3 Production AI Agents (Free LLM Stack)     2025
-• Built 3 AI-powered tools using OpenRouter API (Llama 3.3, DeepSeek, Gemma)
-• AI Consultant Agent: McKinsey-style business analysis from natural language input
-• VC Due Diligence Agent: Investor-grade startup analysis with risk scoring
-• Product Launch Planner: Full GTM plan generator with channel strategy
-• Deployed on Streamlit Cloud with real-time streaming responses
-• Tech: Python, Streamlit, OpenRouter API (free tier)
-• GitHub: github.com/yourusername/ai-portfolio-apps
-```
 
 ---
 
